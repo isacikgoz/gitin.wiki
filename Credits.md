@@ -1,6 +1,6 @@
 # Credits
 - [git2go](https://github.com/libgit2/git2go) for `git` interface
-- [promptui](https://github.com/manifoldco/pormptui) for prompt framework
+- [promptui](https://github.com/manifoldco/promptui) for prompt framework
 - [diffparser](https://github.com/waigani/diffparser) for diff parsing
 - [kingpin](https://github.com/alecthomas/kingpin) for commands and args
 
